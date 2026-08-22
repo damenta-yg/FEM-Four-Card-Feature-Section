@@ -1,0 +1,66 @@
+:root {
+  /* color section */
+  --grey-500: #4d4f62;
+  --grey-400: #6a7178;
+  --white: #fff;
+  --red: #ea5454;
+  --cyan: #44d3d2;
+  --blue: #549ef2;
+  --orange: #fcae4a;
+
+  /* spacing section */
+  --space-100: 0.5rem;
+  --space-200: 1rem;
+  --space-300: 1.5rem;
+  --space-400: 2rem;
+  --space-500: 2.5rem;
+
+  /* typography section */
+  --font-size-preset-1: 2.25rem;
+  --font-size-preset-2: 2.25rem;
+  --font-size-preset-3: 1.25rem;
+  --font-size-preset-4: 0.9375rem;
+  --font-size-preset-5: 0.8125rem;
+
+  --line-height-preset-1: 1.4;
+  --line-height-preset-2: 1.4;
+  --line-height-preset-3: 1.35;
+  --line-height-preset-4: 1.4;
+  --line-height-preset-5: 1.6;
+
+  --letter-spacing-025: 0.25px;
+
+  --font-primary: "Poppins";
+
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-extralight: 200;
+}
+
+h1 {
+  color: red;
+}
+
+/* body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100svh;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 1400px;
+  border: 1px solid black;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  grid-template-rows: repeat((4, 1fr));
+  justify-items: center;
+  row-gap: 20px;
+}
+
+.sub-container {
+  border: 1px solid blue;
+  width: 100%;
+  min-height: 200px;
+} */
