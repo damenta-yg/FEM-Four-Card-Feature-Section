@@ -48,11 +48,55 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-}
-h1 {
-  color: red;
+  flex-direction: column;
+  gap: var(--space-500);
 }
 
+/* Title Container Section */
+.title-container {
+  margin-top: var(--space-500);
+  width: 100%;
+  max-width: 19.75rem;
+  text-align: center;
+}
+
+.title-container h1 {
+  color: var(--grey-500);
+  font-size: 1.5rem;
+  line-height: var(--line-height-preset-2);
+  letter-spacing: var(--letter-spacing-025);
+  font-weight: var(--font-weight-extralight);
+}
+
+.title-container h2 {
+  color: var(--grey-500);
+  font-size: 1.5rem;
+  line-height: var(--line-height-preset-1);
+  letter-spacing: var(--letter-spacing-025);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: 1rem;
+}
+
+.title-container p {
+  color: var(--grey-500);
+  font-size: var(--font-size-preset-4);
+  line-height: var(--line-height-preset-4);
+  font-weight: var(--font-weight-regular);
+}
+
+/* Card Container Section */
+.main-container {
+  width: 100%;
+  max-width: 19.625rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(4, 1fr);
+  min-height: 100svh;
+  row-gap: 2rem;
+  margin-bottom: var(--space-500);
+}
+
+/* Card Detail Section */
 .card {
   border-radius: 8px;
   width: 100%;
@@ -62,12 +106,8 @@ h1 {
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
-
   box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.25);
-}
-
-.border-color-cyan {
-  border-top: 8px solid var(--cyan);
+  max-height: 250px;
 }
 
 .card-title {
@@ -90,26 +130,19 @@ h1 {
   align-self: flex-end;
 }
 
-/* body {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 100svh;
+/* Utility Section */
+.border-color-cyan {
+  border-top: 8px solid var(--cyan);
 }
 
-.main-container {
-  width: 100%;
-  max-width: 1400px;
-  border: 1px solid black;
-  display: grid;
-  grid-template-columns: repeat(1, 1fr);
-  grid-template-rows: repeat((4, 1fr));
-  justify-items: center;
-  row-gap: 20px;
+.border-color-red {
+  border-top: 8px solid var(--red);
 }
 
-.sub-container {
-  border: 1px solid blue;
-  width: 100%;
-  min-height: 200px;
-} */
+.border-color-orange {
+  border-top: 8px solid var(--orange);
+}
+
+.border-color-blue {
+  border-top: 8px solid var(--blue);
+}
